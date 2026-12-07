@@ -4,7 +4,7 @@ A modern and interactive Coffee Rating Application where users can explore diffe
 
 ## 🌐 Live Demo
 
-**Live Website:** https://coffee-rating-app-imci.onrender.com
+**Live Website:** https://coffee-rating-app-imci.onrender.com/
 
 ## 📌 Project Overview
 
